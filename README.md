@@ -5,11 +5,14 @@
 
 ## 1 · Features
 
-- **Java-born.** 18 of 27 public repos are Java. Patterns, concurrency, XML, Swing.
-- **Rust-bound.** Now: inference rate limiting, semantic retrieval, an OMLX CLI.
-- **Measured.** Every number here comes from the GitHub API, not from memory.
-- **Nothing to break.** Every image is a file in this repo. No third-party widgets.
-- **Teaching since 2021.** Java, explained in Spanish, on YouTube.
+- **Backend first.** Java since 2019. 18 of 27 public repos.
+- **Composition over inheritance.** The default, in code and in structure.
+- **Java lover.** 18 repos, a YouTube channel, and the JDK still wins.
+- **Self-taught, methodical.** No bootcamp. Four eras of the same build.
+- **Fake-AI early adopter.** Ships the plumbing, not the demo.
+- **Designer.** This sheet is the portfolio.
+
+*Self-declared: technician, specialist, architect, proactive, restless mind. Measured: everything above.*
 
 ## 2 · General Description
 
