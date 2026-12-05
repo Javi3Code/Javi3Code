@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300" role="img" aria-labelledby="blkTitle blkDesc">
+  <title id="blkTitle">JEY CODE — functional block diagram</title>
+  <desc id="blkDesc">Four sequential blocks: 2019 JVM and bytecode, 2021 teaching, 2024 tooling, 2026 inference infrastructure, supplied by one rail and tied to ground.</desc>
+  <style>
+    .mono  { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+    .lbl   { font-size: 9px; letter-spacing: 1.7px; fill: #8B98A5; }
+    .tiny  { font-size: 7px; letter-spacing: 1.1px; fill: #8B98A5; }
+    .unit  { font-size: 8px; letter-spacing: 1.4px; fill: #8B98A5; }
+    .head  { font-size: 10px; letter-spacing: 1.2px; fill: #E6EDF3; }
+    .body  { font-size: 7.5px; letter-spacing: .3px; fill: #8B98A5; }
+    .sig   { font-size: 7px; letter-spacing: .8px; fill: #58A6FF; }
+    .hair  { stroke: #21262D; stroke-width: 1; fill: none; }
+    .box   { fill: none; stroke: #8B98A5; stroke-opacity: .8; stroke-width: 1.2; }
+    .rail  { stroke: #39D353; stroke-opacity: .8; stroke-width: 1.2; fill: none; }
+    .gnd   { stroke: #8B98A5; stroke-opacity: .7; stroke-width: 1; fill: none; }
+    .dim   { stroke: #8B98A5; stroke-opacity: .55; stroke-width: 1; fill: none; }
+    .node  { fill: #39D353; }
+    .arrow { fill: #8B98A5; }
+    .pulse { fill: none; stroke: #39D353; stroke-width: 1.4; stroke-linecap: round; stroke-dasharray: 4 96; animation: flow 6s linear infinite; }
+    @keyframes flow { from { stroke-dashoffset: 100; } to { stroke-dashoffset: 0; } }
+    @media (prefers-reduced-motion: reduce) { .pulse { animation: none; stroke-dasharray: none; stroke-opacity: .25; } }
+  </style>
+
+  <rect width="1000" height="300" fill="#0B0E11"/>
+
+  <g class="dim" stroke-opacity=".5">
+    <path d="M16 24H32M24 16V32"/>
+    <path d="M968 24H984M976 16V32"/>
+    <path d="M16 276H32M24 268V284"/>
+  </g>
+
+  <g class="mono">
+    <text class="lbl" x="32" y="40">FIG. 2 — FUNCTIONAL BLOCK DIAGRAM</text>
+    <text class="tiny" x="968" y="40" text-anchor="end">REV 2026.11</text>
+  </g>
+  <path class="hair" d="M32 52H968"/>
+
+  <!-- supply rail -->
+  <g class="mono"><text class="tiny" x="32" y="74">VCC</text><text class="body" x="66" y="74">1 × curiosity</text></g>
+  <path class="rail" d="M40 84H960"/>
+  <path class="node" d="M40 81h6v6h-6z"/>
+  <path class="dim" d="M140 84V100M380 84V100M620 84V100M860 84V100"/>
+  <g class="node">
+    <circle cx="140" cy="84" r="2.2"/><circle cx="380" cy="84" r="2.2"/>
+    <circle cx="620" cy="84" r="2.2"/><circle cx="860" cy="84" r="2.2"/>
+  </g>
+
+  <!-- transition signals -->
+  <g class="mono sig" text-anchor="middle">
+    <text x="260" y="96">shipped knowledge</text>
+    <text x="500" y="96">moved to the IDE</text>
+    <text x="740" y="96">moved to the server</text>
+  </g>
+
+  <!-- U1 -->
+  <g>
+    <path class="box" d="M40 100H240V196H40Z"/>
+    <path class="hair" d="M40 118H240"/>
+    <g class="mono">
+      <text class="unit" x="48" y="113">U1</text>
+      <text class="unit" x="232" y="113" text-anchor="end">2019</text>
+      <text class="head" x="48" y="140">JVM &amp;</text>
+      <text class="head" x="48" y="154">BYTECODE</text>
+      <text class="body" x="48" y="172">Java practice repositories:</text>
+      <text class="body" x="48" y="184">patterns, concurrency, XML.</text>
+    </g>
+  </g>
+
+  <!-- U2 -->
+  <g>
+    <path class="box" d="M280 100H480V196H280Z"/>
+    <path class="hair" d="M280 118H480"/>
+    <g class="mono">
+      <text class="unit" x="288" y="113">U2</text>
+      <text class="unit" x="472" y="113" text-anchor="end">2021</text>
+      <text class="head" x="288" y="140">TEACHING</text>
+      <text class="head" x="288" y="154">IN PUBLIC</text>
+      <text class="body" x="288" y="172">A YouTube channel:</text>
+      <text class="body" x="288" y="184">Java, explained in Spanish.</text>
+    </g>
+  </g>
+
+  <!-- U3 -->
+  <g>
+    <path class="box" d="M520 100H720V196H520Z"/>
+    <path class="hair" d="M520 118H720"/>
+    <g class="mono">
+      <text class="unit" x="528" y="113">U3</text>
+      <text class="unit" x="712" y="113" text-anchor="end">2024</text>
+      <text class="head" x="528" y="140">TOOLING</text>
+      <text class="head" x="528" y="154">FOR THE IDE</text>
+      <text class="body" x="528" y="172">Cathedral, an IntelliJ</text>
+      <text class="body" x="528" y="184">theme, written in Kotlin.</text>
+    </g>
+  </g>
+
+  <!-- U4 -->
+  <g>
+    <path class="box" d="M760 100H960V196H760Z"/>
+    <path class="hair" d="M760 118H960"/>
+    <g class="mono">
+      <text class="unit" x="768" y="113">U4</text>
+      <text class="unit" x="952" y="113" text-anchor="end">2026</text>
+      <text class="head" x="768" y="140">INFERENCE</text>
+      <text class="head" x="768" y="154">INFRA</text>
+      <text class="body" x="768" y="172">Rate limiting in Rust,</text>
+      <text class="body" x="768" y="184">retrieval in Python.</text>
+    </g>
+  </g>
+
+  <!-- inter-stage arrows -->
+  <g>
+    <path class="dim" d="M240 148H272"/>
+    <path class="arrow" d="M272 144l8 4-8 4z"/>
+    <path class="dim" d="M480 148H512"/>
+    <path class="arrow" d="M512 144l8 4-8 4z"/>
+    <path class="dim" d="M720 148H752"/>
+    <path class="arrow" d="M752 144l8 4-8 4z"/>
+  </g>
+
+  <!-- ground -->
+  <path class="gnd" d="M40 232H960"/>
+  <path class="dim" d="M140 196V232M380 196V232M620 196V232M860 196V232"/>
+  <g class="gnd">
+    <path d="M40 232V244M32 244H48M35 249H45M38 254H42"/>
+  </g>
+  <g class="mono"><text class="tiny" x="956" y="228" text-anchor="end">GND</text></g>
+
+  <!-- travelling pulse along one stub path -->
+  <path class="pulse" pathLength="100" d="M40 84H140V232H40"/>
+
+  <g class="mono">
+    <text class="tiny" x="32" y="272">NOTE 1 — U1 THROUGH U4 ARE SEQUENTIAL; EACH STAGE SUPPLIES THE NEXT.</text>
+    <text class="tiny" x="968" y="272" text-anchor="end">ALL DIMENSIONS IN px</text>
+  </g>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 380" width="1000" height="380" role="img" aria-labelledby="cTitle cDesc">
+  <title id="cTitle">JEY CODE — typical performance characteristics</title>
+  <desc id="cDesc">Public repositories created per year and the cumulative total, read from the GitHub API: 27 repositories across 6 years.</desc>
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+    .lbl  { font-size: 9px; letter-spacing: 1.7px; fill: #8B98A5; }
+    .tiny { font-size: 7px; letter-spacing: 1.1px; fill: #8B98A5; }
+    .k    { font-size: 8px; letter-spacing: 1.2px; fill: #8B98A5; }
+    .v    { font-size: 9px; letter-spacing: .4px; fill: #E6EDF3; }
+    .hair { stroke: #21262D; stroke-width: 1; fill: none; }
+    .axis { stroke: #8B98A5; stroke-opacity: .6; stroke-width: 1; fill: none; }
+    .curve { fill: none; stroke: #39D353; stroke-width: 1.6; stroke-linejoin: round; }
+    .draw { stroke-dasharray: 100; stroke-dashoffset: 100; animation: draw 2.4s ease-out forwards; }
+    @keyframes draw { to { stroke-dashoffset: 0; } }
+    @media (prefers-reduced-motion: reduce) { .draw { animation: none; stroke-dashoffset: 0; } }
+  </style>
+
+  <rect width="1000" height="380" fill="#0B0E11"/>
+
+  <g class="mono">
+    <text class="lbl" x="32" y="40">FIG. 3 — TYPICAL PERFORMANCE CHARACTERISTICS</text>
+    <text class="tiny" x="968" y="40" text-anchor="end">GENERATED — DO NOT EDIT</text>
+  </g>
+  <path class="hair" d="M32 52H968"/>
+
+  <g class="mono">
+    <text class="lbl" x="32" y="88">(a) REPOSITORIES CREATED PER YEAR</text>
+    <path class="hair" d="M96 232.0H960"/><text class="v" x="84" y="235.0" text-anchor="end">0</text><path class="hair" d="M96 174.0H960"/><text class="v" x="84" y="177.0" text-anchor="end">10</text><path class="hair" d="M96 116.0H960"/><text class="v" x="84" y="119.0" text-anchor="end">20</text>
+    <rect x="141.0" y="121.8" width="54.0" height="110.2" fill="#39D353" fill-opacity="0.85"/><rect x="285.0" y="232.0" width="54.0" height="0.0" fill="#39D353" fill-opacity="0.85"/><rect x="429.0" y="208.8" width="54.0" height="23.2" fill="#39D353" fill-opacity="0.85"/><rect x="573.0" y="226.2" width="54.0" height="5.8" fill="#39D353" fill-opacity="0.85"/><rect x="717.0" y="232.0" width="54.0" height="0.0" fill="#39D353" fill-opacity="0.85"/><rect x="861.0" y="214.6" width="54.0" height="17.4" fill="#39D353" fill-opacity="0.85"/>
+    <path class="axis" d="M96 232H960"/>
+    <text class="v" x="168.0" y="115.8" text-anchor="middle">19</text><text class="k" x="168.0" y="248.0" text-anchor="middle">2021</text><text class="v" x="312.0" y="226.0" text-anchor="middle">0</text><text class="k" x="312.0" y="248.0" text-anchor="middle">2022</text><text class="v" x="456.0" y="202.8" text-anchor="middle">4</text><text class="k" x="456.0" y="248.0" text-anchor="middle">2023</text><text class="v" x="600.0" y="220.2" text-anchor="middle">1</text><text class="k" x="600.0" y="248.0" text-anchor="middle">2024</text><text class="v" x="744.0" y="226.0" text-anchor="middle">0</text><text class="k" x="744.0" y="248.0" text-anchor="middle">2025</text><text class="v" x="888.0" y="208.6" text-anchor="middle">3</text><text class="k" x="888.0" y="248.0" text-anchor="middle">2026</text>
+  </g>
+
+  <g class="mono">
+    <text class="lbl" x="32" y="272">(b) CUMULATIVE PUBLIC REPOSITORIES</text>
+    <path class="axis" d="M96 352H960"/>
+    <path class="curve draw" pathLength="100" d="M168.0 312.6 L312.0 312.6 L456.0 304.3 L600.0 302.2 L744.0 302.2 L888.0 296.0"/>
+    <circle cx="168.0" cy="312.6" r="2.4" fill="#39D353"/><circle cx="312.0" cy="312.6" r="2.4" fill="#39D353"/><circle cx="456.0" cy="304.3" r="2.4" fill="#39D353"/><circle cx="600.0" cy="302.2" r="2.4" fill="#39D353"/><circle cx="744.0" cy="302.2" r="2.4" fill="#39D353"/><circle cx="888.0" cy="296.0" r="2.4" fill="#39D353"/>
+    <text class="v" x="898.0" y="299.0">27</text>
+  </g>
+
+  <path class="hair" d="M32 366H968"/>
+  <g class="mono">
+    <text class="tiny" x="32" y="378">SOURCE api.github.com/users/Javi3Code · 27 PUBLIC REPOSITORIES · 7 LANGUAGES · 17 STARS</text>
+    <text class="tiny" x="968" y="378" text-anchor="end">ALL DIMENSIONS IN px</text>
+  </g>
+</svg>

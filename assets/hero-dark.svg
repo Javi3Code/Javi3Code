@@ -1,0 +1,198 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 420" width="1000" height="420" role="img" aria-labelledby="heroTitle heroDesc">
+  <title id="heroTitle">JEY CODE — datasheet cover, QFP-24 package outline</title>
+  <desc id="heroDesc">Technical drawing of a QFP-24 package. The die is marked JEY CODE, part number JC-2026-11, tagline: Java-born. Rust-bound. Measured, not claimed.</desc>
+  <style>
+    .mono  { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+    .lbl   { font-size: 9px; letter-spacing: 1.7px; fill: #8B98A5; }
+    .tiny  { font-size: 7px; letter-spacing: 1.1px; fill: #8B98A5; }
+    .val   { font-size: 13px; letter-spacing: .6px; fill: #E6EDF3; }
+    .note  { font-size: 8.5px; letter-spacing: .3px; fill: #8B98A5; }
+    .mark  { font-size: 30px; letter-spacing: 3px; fill: #E6EDF3; }
+    .part  { font-size: 10px; letter-spacing: 4.5px; fill: #8B98A5; }
+    .tag   { font-size: 9.5px; letter-spacing: .8px; fill: #8B98A5; }
+    .cell  { font-size: 9px; letter-spacing: 1.4px; fill: #E6EDF3; }
+    .cells { font-size: 8px; letter-spacing: 1.1px; fill: #8B98A5; }
+    .outline { fill: none; stroke: #E6EDF3; stroke-opacity: .85; stroke-width: 1.4; }
+    .inner   { fill: none; stroke: #8B98A5; stroke-opacity: .45; stroke-width: 1; }
+    .hair    { stroke: #21262D; stroke-width: 1; fill: none; }
+    .dim     { stroke: #8B98A5; stroke-opacity: .65; stroke-width: 1; fill: none; }
+    .pin     { fill: #8B98A5; }
+    .led     { fill: #39D353; }
+    .ledDim  { fill: #58A6FF; }
+    .trace {
+      fill: none; stroke: #39D353; stroke-width: 1.6; stroke-linecap: round;
+      stroke-dasharray: 7 93;
+      animation: sweep 8s linear infinite;
+    }
+    @keyframes sweep { from { stroke-dashoffset: 100; } to { stroke-dashoffset: 0; } }
+    @media (prefers-reduced-motion: reduce) {
+      .trace { animation: none; stroke-dasharray: none; stroke-opacity: .3; }
+    }
+  </style>
+
+  <rect width="1000" height="420" fill="#0B0E11"/>
+
+  <!-- registration crosses -->
+  <g class="dim" stroke-opacity=".5">
+    <path d="M16 24H32M24 16V32"/>
+    <path d="M968 24H984M976 16V32"/>
+    <path d="M16 392H32M24 384V400"/>
+  </g>
+
+  <!-- sheet header -->
+  <g class="mono">
+    <text class="tiny" x="32" y="36">ALL DIMENSIONS IN px</text>
+    <text class="tiny" x="968" y="36" text-anchor="end">SHEET 1 OF 1</text>
+  </g>
+  <path class="hair" d="M32 48H968"/>
+  <path class="hair" d="M32 52H968" stroke-opacity=".5"/>
+
+  <!-- figure caption -->
+  <g class="mono"><text class="lbl" x="32" y="86">FIG. 1 — PACKAGE OUTLINE</text></g>
+
+  <!-- left data block -->
+  <g class="mono">
+    <path class="hair" d="M32 106H300"/>
+    <text class="lbl" x="32" y="124">PKG</text>
+    <text class="val" x="300" y="124" text-anchor="end">QFP-24</text>
+    <path class="hair" d="M32 132H300"/>
+    <text class="lbl" x="32" y="150">PART</text>
+    <text class="val" x="300" y="150" text-anchor="end">JC-2026-11</text>
+    <path class="hair" d="M32 158H300"/>
+    <text class="lbl" x="32" y="176">REPOS</text>
+    <text class="val" x="300" y="176" text-anchor="end">27 PUBLIC</text>
+    <path class="hair" d="M32 184H300"/>
+    <text class="lbl" x="32" y="202">LANG</text>
+    <text class="val" x="300" y="202" text-anchor="end">07</text>
+    <path class="hair" d="M32 210H300"/>
+
+    <text class="lbl" x="32" y="244">ON-DIE PERIPHERALS</text>
+    <circle class="led" cx="36" cy="260" r="2.5"/>
+    <text class="note" x="48" y="263">JVM</text>
+    <circle class="led" cx="36" cy="280" r="2.5"/>
+    <text class="note" x="48" y="283">RUST</text>
+    <circle class="led" cx="36" cy="300" r="2.5"/>
+    <text class="note" x="48" y="303">SHELL</text>
+    <circle class="ledDim" cx="152" cy="260" r="2.5"/>
+    <text class="note" x="164" y="263">KOTLIN</text>
+    <circle class="ledDim" cx="152" cy="280" r="2.5"/>
+    <text class="note" x="164" y="283">PYTHON</text>
+    <circle class="ledDim" cx="152" cy="300" r="2.5"/>
+    <text class="note" x="164" y="303">LLM</text>
+
+    <text class="tiny" x="32" y="336" fill-opacity=".7">PROGRAMMING SINCE LATE 2019</text>
+  </g>
+
+  <!-- package body -->
+  <path class="outline" d="M374 96H602L618 112V340L602 356H374L358 340V112Z"/>
+  <path class="inner" d="M382 104H594L610 120V332L594 348H382L366 332V120Z"/>
+  <circle class="led" cx="388" cy="122" r="3"/>
+
+  <!-- pins: 1-6 left, 7-12 bottom, 13-18 right, 19-24 top (counter-clockwise from pin 1) -->
+  <g class="pin">
+    <rect x="338" y="136" width="20" height="10"/>
+    <rect x="338" y="170" width="20" height="10"/>
+    <rect x="338" y="204" width="20" height="10"/>
+    <rect x="338" y="238" width="20" height="10"/>
+    <rect x="338" y="272" width="20" height="10"/>
+    <rect x="338" y="306" width="20" height="10"/>
+    <rect x="398" y="356" width="10" height="20"/>
+    <rect x="432" y="356" width="10" height="20"/>
+    <rect x="466" y="356" width="10" height="20"/>
+    <rect x="500" y="356" width="10" height="20"/>
+    <rect x="534" y="356" width="10" height="20"/>
+    <rect x="568" y="356" width="10" height="20"/>
+    <rect x="618" y="306" width="20" height="10"/>
+    <rect x="618" y="272" width="20" height="10"/>
+    <rect x="618" y="238" width="20" height="10"/>
+    <rect x="618" y="204" width="20" height="10"/>
+    <rect x="618" y="170" width="20" height="10"/>
+    <rect x="618" y="136" width="20" height="10"/>
+    <rect x="568" y="76" width="10" height="20"/>
+    <rect x="534" y="76" width="10" height="20"/>
+    <rect x="500" y="76" width="10" height="20"/>
+    <rect x="466" y="76" width="10" height="20"/>
+    <rect x="432" y="76" width="10" height="20"/>
+    <rect x="398" y="76" width="10" height="20"/>
+  </g>
+
+  <!-- pin numbers -->
+  <g class="mono tiny" text-anchor="middle">
+    <text x="328" y="144" text-anchor="end">1</text>
+    <text x="328" y="178" text-anchor="end">2</text>
+    <text x="328" y="212" text-anchor="end">3</text>
+    <text x="328" y="246" text-anchor="end">4</text>
+    <text x="328" y="280" text-anchor="end">5</text>
+    <text x="328" y="314" text-anchor="end">6</text>
+    <text x="403" y="390">7</text>
+    <text x="437" y="390">8</text>
+    <text x="471" y="390">9</text>
+    <text x="505" y="390">10</text>
+    <text x="539" y="390">11</text>
+    <text x="573" y="390">12</text>
+    <text x="648" y="314" text-anchor="start">13</text>
+    <text x="648" y="280" text-anchor="start">14</text>
+    <text x="648" y="246" text-anchor="start">15</text>
+    <text x="648" y="212" text-anchor="start">16</text>
+    <text x="648" y="178" text-anchor="start">17</text>
+    <text x="648" y="144" text-anchor="start">18</text>
+    <text x="573" y="70">19</text>
+    <text x="539" y="70">20</text>
+    <text x="505" y="70">21</text>
+    <text x="471" y="70">22</text>
+    <text x="437" y="70">23</text>
+    <text x="403" y="70">24</text>
+  </g>
+
+  <!-- die marking -->
+  <g class="mono" text-anchor="middle">
+    <text class="mark" x="488" y="212">JEY CODE</text>
+    <text class="part" x="488" y="234">JC-2026-11</text>
+    <text class="tag" x="488" y="270">Java-born. Rust-bound.</text>
+    <text class="tag" x="488" y="288">Measured, not claimed.</text>
+  </g>
+
+  <!-- travelling trace -->
+  <path class="trace" pathLength="100" d="M382 104H594L610 120V332L594 348H382L366 332V120Z"/>
+
+  <!-- vertical dimension -->
+  <g class="dim">
+    <path d="M664 96V356"/>
+    <path d="M658 96H670M658 356H670"/>
+  </g>
+  <g class="mono"><text class="tiny" x="682" y="230" transform="rotate(-90 682 230)" text-anchor="middle">260 NOM</text></g>
+
+  <!-- right ratings block -->
+  <g class="mono">
+    <text class="lbl" x="700" y="86">ABSOLUTE MAXIMUM</text>
+    <path class="hair" d="M700 106H968"/>
+    <text class="lbl" x="700" y="124">TSC</text>
+    <text class="val" x="968" y="124" text-anchor="end">2 DAYS</text>
+    <path class="hair" d="M700 132H968"/>
+    <text class="lbl" x="700" y="150">UNVERIFIED</text>
+    <text class="val" x="968" y="150" text-anchor="end">NOT RATED</text>
+    <path class="hair" d="M700 158H968"/>
+    <text class="lbl" x="700" y="176">VENDOR-WIDGET</text>
+    <text class="val" x="968" y="176" text-anchor="end">NOT RATED</text>
+    <path class="hair" d="M700 184H968"/>
+    <text class="lbl" x="700" y="202">UNTESTED</text>
+    <text class="val" x="968" y="202" text-anchor="end">NOT RATED</text>
+    <path class="hair" d="M700 210H968"/>
+
+    <text class="tiny" x="700" y="246">NOTE 1</text>
+    <text class="note" x="700" y="264">Ratings are absolute maximums,</text>
+    <text class="note" x="700" y="278">never recommendations.</text>
+  </g>
+
+  <!-- title block -->
+  <g class="mono">
+    <path class="hair" d="M700 348H968V400H700Z"/>
+    <path class="hair" d="M800 348V400M900 348V400"/>
+    <text class="cell" x="708" y="368">JEY CODE</text>
+    <text class="cells" x="708" y="386">JC-2026-11</text>
+    <text class="cell" x="808" y="368">DATASHEET</text>
+    <text class="cells" x="808" y="386">REV 2026.11</text>
+    <text class="cell" x="908" y="368">SHEET</text>
+    <text class="cells" x="908" y="386">1 OF 1</text>
+  </g>
+</svg>
