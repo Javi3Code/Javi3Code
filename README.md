@@ -68,7 +68,7 @@ Generated daily from the API; commits only when the numbers move. Empty years st
 | 1–6 | `JVM` · `JAVA` | The home platform. 18 repositories. |
 | 7–9 | `XML` · `JDBC` · `SWING` | Standard library: DOM, SAX, JAXB, reflection, UI effects. |
 | 10–11 | `KOTLIN` · `IDE` | Cathedral, an IntelliJ theme. |
-| 12–14 | `RUST` · `TTL` | Slot-based concurrency adapter for AI inference. |
+| 12–14 | `RUST` · `TTL` | Inference gateway: rate-limiter core, omlx proxy, nan relay. |
 | 15–17 | `PYTHON` · `EMBEDDINGS` | Semantic retrieval, ranked with measured evidence. |
 | 18–20 | `SHELL` · `LLM` | OMLX chat CLI: reasoning control, usage stats, config sync. |
 | 21 | `YT` | [Jey Code](https://www.youtube.com/channel/UC5xqFtQ9o3gNIGABG3s3Yyw) — Java in Spanish. |
@@ -80,7 +80,7 @@ Generated daily from the API; commits only when the numbers move. Empty years st
 | Repository | Language | Description |
 | --- | --- | --- |
 | [`omlx_provider`](https://github.com/Javi3Code/omlx_provider) | Shell | OMLX chat with reasoning control and usage stats. |
-| [`jai-inference-rate-limiter-adapter`](https://github.com/Javi3Code/jai-inference-rate-limiter-adapter) | Rust | Slot-based concurrency, TTL reclamation. |
+| [`jai-inference`](https://github.com/Javi3Code/jai-inference) | Rust, Go, Shell | Inference gateway: rate-limiter core, omlx proxy, nan relay. |
 | [`smart-retrieval`](https://github.com/Javi3Code/smart-retrieval) | Python | Semantic retrieval with measured evidence. |
 | [`JAVA_EXTERNAL_LIBRARIES`](https://github.com/Javi3Code/JAVA_EXTERNAL_LIBRARIES) | Java | Libraries outside the JDK. Most-starred part. |
 | [`JAVA_MULTI_THREAD`](https://github.com/Javi3Code/JAVA_MULTI_THREAD) | Java | Multi-threaded Java, for the channel. |
@@ -97,6 +97,7 @@ Generated daily from the API; commits only when the numbers move. Empty years st
 | 2024.12 | 2024-12 | Cathedral: Kotlin tooling. |
 | 2026.11 | 2026-11 | Inference infrastructure: Rust, Python, Shell. |
 | 2026.12 | 2026-12 | This sheet: generated curves, no third-party images. |
+| 2026.12b | 2026-12 | `jai-inference`: the three inference modules in one repository. |
 
 ## 10 · Notices
 
