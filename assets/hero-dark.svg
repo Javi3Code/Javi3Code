@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 420" width="1000" height="420" role="img" aria-labelledby="heroTitle heroDesc">
   <title id="heroTitle">JEY CODE — datasheet cover, QFP-24 package outline</title>
-  <desc id="heroDesc">Technical drawing of a QFP-24 package. The die is marked JEY CODE, part number JC-2026-11, tagline: Java-born. Rust-bound. Measured, not claimed.</desc>
+  <desc id="heroDesc">Technical drawing of a QFP-24 package. The die is marked JEY CODE, part number JC-2026-12, tagline: Java-born. Rust-bound. Measured, not claimed.</desc>
   <style>
     .mono  { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
     .lbl   { font-size: 9px; letter-spacing: 1.7px; fill: #8B98A5; }
@@ -57,10 +57,10 @@
     <text class="val" x="300" y="124" text-anchor="end">QFP-24</text>
     <path class="hair" d="M32 132H300"/>
     <text class="lbl" x="32" y="150">PART</text>
-    <text class="val" x="300" y="150" text-anchor="end">JC-2026-11</text>
+    <text class="val" x="300" y="150" text-anchor="end">JC-2026-12</text>
     <path class="hair" d="M32 158H300"/>
     <text class="lbl" x="32" y="176">REPOS</text>
-    <text class="val" x="300" y="176" text-anchor="end">27 PUBLIC</text>
+    <text class="val" x="300" y="176" text-anchor="end">28 PUBLIC</text>
     <path class="hair" d="M32 184H300"/>
     <text class="lbl" x="32" y="202">LANG</text>
     <text class="val" x="300" y="202" text-anchor="end">07</text>
@@ -147,7 +147,7 @@
   <!-- die marking -->
   <g class="mono" text-anchor="middle">
     <text class="mark" x="488" y="212">JEY CODE</text>
-    <text class="part" x="488" y="234">JC-2026-11</text>
+    <text class="part" x="488" y="234">JC-2026-12</text>
     <text class="tag" x="488" y="270">Java-born. Rust-bound.</text>
     <text class="tag" x="488" y="288">Measured, not claimed.</text>
   </g>
@@ -167,7 +167,7 @@
     <text class="lbl" x="700" y="86">ABSOLUTE MAXIMUM</text>
     <path class="hair" d="M700 106H968"/>
     <text class="lbl" x="700" y="124">TSC</text>
-    <text class="val" x="968" y="124" text-anchor="end">2 DAYS</text>
+    <text class="val" x="968" y="124" text-anchor="end">18 MIN</text>
     <path class="hair" d="M700 132H968"/>
     <text class="lbl" x="700" y="150">UNVERIFIED</text>
     <text class="val" x="968" y="150" text-anchor="end">NOT RATED</text>
@@ -189,9 +189,9 @@
     <path class="hair" d="M700 348H968V400H700Z"/>
     <path class="hair" d="M800 348V400M900 348V400"/>
     <text class="cell" x="708" y="368">JEY CODE</text>
-    <text class="cells" x="708" y="386">JC-2026-11</text>
+    <text class="cells" x="708" y="386">JC-2026-12</text>
     <text class="cell" x="808" y="368">DATASHEET</text>
-    <text class="cells" x="808" y="386">REV 2026.11</text>
+    <text class="cells" x="808" y="386">REV 2026.12</text>
     <text class="cell" x="908" y="368">SHEET</text>
     <text class="cells" x="908" y="386">1 OF 1</text>
   </g>

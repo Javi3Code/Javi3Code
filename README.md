@@ -1,11 +1,11 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" alt="JEY CODE datasheet cover: QFP-24 package outline, part JC-2026-11, die marked Java-born. Rust-bound. Measured, not claimed." width="100%">
+  <img src="assets/hero-light.svg" alt="JEY CODE datasheet cover: QFP-24 package outline, part JC-2026-12, die marked Java-born. Rust-bound. Measured, not claimed." width="100%">
 </picture>
 
 ## 1 · Features
 
-- **Backend first.** Java since 2019. 18 of 27 public repos.
+- **Backend first.** Java since 2019. 18 of 28 public repos.
 - **Composition over inheritance.** The default, in code and in structure.
 - **Java lover.** 18 repos, a YouTube channel, and the JDK still wins.
 - **Self-taught, methodical.** No bootcamp. Four eras of the same build.
@@ -16,13 +16,13 @@
 
 ## 2 · General Description
 
-One developer, four eras. Started on the JVM, taught it in Spanish, moved to the server. Everything on this sheet is checkable against the API behind it.
+One developer, four eras. Started on the JVM, taught it in Spanish, moved to the server. Every number on this sheet checks out against the public API.
 
 ## 3 · Absolute Maximum Ratings
 
 | Symbol | Parameter | Rating |
 | --- | --- | --- |
-| `TSC` | Time since last commit | 2 days |
+| `TSC` | Time since last commit | 18 minutes |
 | `UNVERIFIED` | Claim without public evidence | 0 |
 | `VENDOR-WIDGET` | Third-party image service in a README | 0 |
 | `UNTESTED` | Behavior merged with no failing test first | 0 |
@@ -35,13 +35,13 @@ One developer, four eras. Started on the JVM, taught it in Spanish, moved to the
 | Symbol | Parameter | Value |
 | --- | --- | --- |
 | `N` | Years shipping code | 7 (since late 2019) |
-| `R[PUB]` | Public repositories | 27 |
+| `R[PUB]` | Public repositories | 28 |
 | `★` | Stars | 17 |
 | `λ` | Primary languages | 7 |
 | `YT` | Channel live since | 2020 |
 | `V[DD]` | Supply | 1 × curiosity |
 
-**Test conditions.** GitHub API, 2026-12-05. Forks excluded. Section 6 is live; this table is a snapshot.
+**Test conditions.** GitHub API, 2026-12-19. Forks excluded. Section 6 is live; this table is a snapshot.
 
 ## 5 · Functional Block Diagram
 
@@ -56,10 +56,10 @@ U1–U4 are eras, not employers. Each one supplied the next.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/curves-dark.svg">
-  <img src="assets/curves-light.svg" alt="Generated panels: repositories created per year, cumulative total 27." width="100%">
+  <img src="assets/curves-light.svg" alt="Generated panels: repositories created per year, cumulative total 28." width="100%">
 </picture>
 
-Generated daily from the API; commits only when the numbers move. Empty years stay as zero bars.
+Generated from the API on a schedule and on every push; commits only when the numbers move. Empty years stay as zero bars.
 
 ## 7 · Pin Configuration and Function
 
@@ -70,7 +70,7 @@ Generated daily from the API; commits only when the numbers move. Empty years st
 | 10–11 | `KOTLIN` · `IDE` | Cathedral, an IntelliJ theme. |
 | 12–14 | `RUST` · `TTL` | Inference gateway: rate-limiter core, omlx proxy, nan relay. |
 | 15–17 | `PYTHON` · `EMBEDDINGS` | Semantic retrieval, ranked with measured evidence. |
-| 18–20 | `SHELL` · `LLM` | OMLX chat CLI: reasoning control, usage stats, config sync. |
+| 18–20 | `GO` · `PACT` | Machine-checkable contract layer: the repo requests, the machine grants. |
 | 21 | `YT` | [Jey Code](https://www.youtube.com/channel/UC5xqFtQ9o3gNIGABG3s3Yyw) — Java in Spanish. |
 | 22 | `GH-A` | [Earlier account](https://github.com/javierpalo), Inditex period. |
 | 23–24 | `NC` | Reserved. Not finished. |
@@ -79,9 +79,10 @@ Generated daily from the API; commits only when the numbers move. Empty years st
 
 | Repository | Language | Description |
 | --- | --- | --- |
-| [`omlx_provider`](https://github.com/Javi3Code/omlx_provider) | Shell | OMLX chat with reasoning control and usage stats. |
+| [`jai_faust`](https://github.com/Javi3Code/jai_faust) | Go | Machine-checkable contract layer: the repo requests, the machine grants. |
+| [`jai_istari`](https://github.com/Javi3Code/jai_istari) | Python | Zero-trust defensive-security agent system. Python stdlib only. |
 | [`jai-inference`](https://github.com/Javi3Code/jai-inference) | Rust, Go, Shell | Inference gateway: rate-limiter core, omlx proxy, nan relay. |
-| [`smart-retrieval`](https://github.com/Javi3Code/smart-retrieval) | Python | Semantic retrieval with measured evidence. |
+| [`rhizoma`](https://github.com/Javi3Code/rhizoma) | Python | Semantic retrieval with measured evidence. |
 | [`JAVA_EXTERNAL_LIBRARIES`](https://github.com/Javi3Code/JAVA_EXTERNAL_LIBRARIES) | Java | Libraries outside the JDK. Most-starred part. |
 | [`JAVA_MULTI_THREAD`](https://github.com/Javi3Code/JAVA_MULTI_THREAD) | Java | Multi-threaded Java, for the channel. |
 | [`Cathedral_Theme`](https://github.com/Javi3Code/Cathedral_Theme) | Kotlin | Cathedral, an IntelliJ IDEA theme. |
@@ -98,6 +99,7 @@ Generated daily from the API; commits only when the numbers move. Empty years st
 | 2026.11 | 2026-11 | Inference infrastructure: Rust, Python, Shell. |
 | 2026.12 | 2026-12 | This sheet: generated curves, no third-party images. |
 | 2026.12b | 2026-12 | `jai-inference`: the three inference modules in one repository. |
+| 2026.12c | 2026-12 | Stats refresh automation: TSC and REV now maintained by profile.yml |
 
 ## 10 · Notices
 
