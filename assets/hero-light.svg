@@ -38,9 +38,12 @@
     @keyframes sweep { from { stroke-dashoffset: 100; } to { stroke-dashoffset: 0; } }
     .pinPulse { animation: pinBlink 3.5s ease-in-out infinite; }
     @keyframes pinBlink { 0%, 100% { opacity: 1; } 50% { opacity: .45; } }
+    .scan { animation: scan 12s linear infinite; }
+    @keyframes scan { from { transform: translateY(0); } to { transform: translateY(620px); } }
     @media (prefers-reduced-motion: reduce) {
       .flow, .flow2, .flow3, .trace { animation: none; stroke-dasharray: none; }
       .pinPulse { animation: none; opacity: 1; }
+      .scan { animation: none; opacity: 0; }
     }
   </style>
 
@@ -51,6 +54,11 @@
     <pattern id="gridMajor" width="120" height="120" patternUnits="userSpaceOnUse">
       <path d="M120 0H0V120" fill="none" stroke="#DCE4F0" stroke-width="1" opacity=".8"/>
     </pattern>
+    <linearGradient id="scanG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4F46E5" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#4F46E5" stop-opacity=".04"/>
+      <stop offset="1" stop-color="#4F46E5" stop-opacity="0"/>
+    </linearGradient>
   </defs>
 
   <rect width="1000" height="460" fill="#F8FAFC"/>
@@ -270,4 +278,7 @@
     <text class="cell" x="908" y="368">SHEET</text>
     <text class="cells" x="908" y="386">1 OF 1</text>
   </g>
+
+  <!-- scanline shimmer -->
+  <rect class="scan" x="0" y="-140" width="1000" height="140" fill="url(#scanG)"/>
 </svg>

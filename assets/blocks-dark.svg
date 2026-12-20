@@ -24,8 +24,8 @@
       stroke-dasharray: 14 86;
       animation: flow 6s linear infinite;
     }
-    .pulse2 { animation-delay: 2s; }
-    .pulse3 { animation-delay: 4s; }
+    .pulse2 { animation-delay: 2s; animation-fill-mode: backwards; }
+    .pulse3 { animation-delay: 4s; animation-fill-mode: backwards; }
     @keyframes flow { from { stroke-dashoffset: 100; } to { stroke-dashoffset: 0; } }
     .railPulse {
       fill: none; stroke: #22D3EE; stroke-width: 1.6; stroke-linecap: round;
@@ -33,9 +33,9 @@
       animation: flow 11s linear infinite;
     }
     .led  { fill: #22D3EE; animation: blink 4s ease-in-out infinite; }
-    .led2 { animation-delay: 1s; }
+    .led2 { animation-delay: 1s; animation-fill-mode: backwards; }
     .ledV { fill: #8B5CF6; animation: blink 4s ease-in-out 2s infinite; }
-    .ledV2 { animation-delay: 3s; }
+    .ledV2 { animation-delay: 3s; animation-fill-mode: backwards; }
     @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: .35; } }
     @media (prefers-reduced-motion: reduce) {
       .pulse, .pulse2, .pulse3, .railPulse { animation: none; stroke-dasharray: none; stroke-opacity: .3; }
