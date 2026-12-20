@@ -1,42 +1,76 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 420" width="1000" height="420" role="img" aria-labelledby="heroTitle heroDesc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 460" width="1000" height="460" role="img" aria-labelledby="heroTitle heroDesc">
   <title id="heroTitle">JEY CODE — datasheet cover, QFP-24 package outline</title>
-  <desc id="heroDesc">Technical drawing of a QFP-24 package. The die is marked JEY CODE, part number JC-2026-12, tagline: Java-born. Rust-bound. Measured, not claimed.</desc>
+  <desc id="heroDesc">Futuristic datasheet cover on paper-white technical stock with a faint blueprint grid: a QFP-24 package with chamfered corners sits centered, its pins fanning out to the sheet margins on smooth bezier traces in a single restrained indigo accent. The die is marked JEY CODE, part number JC-2026-12, tagline: Java-born. Rust-bound. Measured, not claimed.</desc>
   <style>
     .mono  { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
-    .lbl   { font-size: 9px; letter-spacing: 1.7px; fill: #5A6672; }
-    .tiny  { font-size: 7px; letter-spacing: 1.1px; fill: #5A6672; }
-    .val   { font-size: 13px; letter-spacing: .6px; fill: #14181C; }
-    .note  { font-size: 8.5px; letter-spacing: .3px; fill: #5A6672; }
-    .mark  { font-size: 30px; letter-spacing: 3px; fill: #14181C; }
-    .part  { font-size: 10px; letter-spacing: 4.5px; fill: #5A6672; }
-    .tag   { font-size: 9.5px; letter-spacing: .8px; fill: #5A6672; }
-    .cell  { font-size: 9px; letter-spacing: 1.4px; fill: #14181C; }
-    .cells { font-size: 8px; letter-spacing: 1.1px; fill: #5A6672; }
-    .outline { fill: none; stroke: #14181C; stroke-opacity: .85; stroke-width: 1.4; }
-    .inner   { fill: none; stroke: #5A6672; stroke-opacity: .45; stroke-width: 1; }
-    .hair    { stroke: #D8D3C6; stroke-width: 1; fill: none; }
-    .dim     { stroke: #5A6672; stroke-opacity: .65; stroke-width: 1; fill: none; }
-    .pin     { fill: #5A6672; }
-    .led     { fill: #0B7A3B; }
-    .ledDim  { fill: #0550AE; }
+    .lbl   { font-size: 9px; letter-spacing: 1.7px; fill: #5B6B84; }
+    .tiny  { font-size: 7px; letter-spacing: 1.1px; fill: #5B6B84; }
+    .val   { font-size: 13px; letter-spacing: .6px; fill: #0F172A; }
+    .note  { font-size: 8.5px; letter-spacing: .3px; fill: #5B6B84; }
+    .mark  { font-size: 30px; letter-spacing: 3px; fill: #0F172A; }
+    .part  { font-size: 10px; letter-spacing: 4.5px; fill: #5B6B84; }
+    .tag   { font-size: 9.5px; letter-spacing: .8px; fill: #475569; }
+    .cell  { font-size: 9px; letter-spacing: 1.4px; fill: #0F172A; }
+    .cells { font-size: 8px; letter-spacing: 1.1px; fill: #5B6B84; }
+    .outline { fill: none; stroke: #0F172A; stroke-opacity: .85; stroke-width: 1.4; }
+    .inner   { fill: none; stroke: #5B6B84; stroke-opacity: .45; stroke-width: 1; }
+    .hair    { stroke: #E2E8F0; stroke-width: 1; fill: none; }
+    .dim     { stroke: #5B6B84; stroke-opacity: .6; stroke-width: 1; fill: none; }
+    .pin     { fill: #94A3B8; }
+    .via     { fill: #4F46E5; fill-opacity: .85; }
+    .led     { fill: #4F46E5; }
+    .ledDim  { fill: #7C3AED; }
+    .fan     { fill: none; stroke: #4F46E5; stroke-opacity: .4; stroke-width: 1; stroke-linecap: round; }
+    .flow {
+      fill: none; stroke: #4F46E5; stroke-width: 1.4; stroke-linecap: round;
+      stroke-dasharray: 10 90;
+      animation: flow 6s linear infinite;
+    }
+    .flow2 { animation-delay: 1.6s; }
+    .flow3 { animation-delay: 3.2s; }
+    @keyframes flow { from { stroke-dashoffset: 100; } to { stroke-dashoffset: 0; } }
     .trace {
-      fill: none; stroke: #0B7A3B; stroke-width: 1.6; stroke-linecap: round;
+      fill: none; stroke: #4F46E5; stroke-width: 1.4; stroke-linecap: round;
+      stroke-opacity: .5;
       stroke-dasharray: 7 93;
-      animation: sweep 8s linear infinite;
+      animation: sweep 9s linear infinite;
     }
     @keyframes sweep { from { stroke-dashoffset: 100; } to { stroke-dashoffset: 0; } }
+    .pinPulse { animation: pinBlink 3.5s ease-in-out infinite; }
+    @keyframes pinBlink { 0%, 100% { opacity: 1; } 50% { opacity: .45; } }
+    .scan { animation: scan 12s linear infinite; }
+    @keyframes scan { from { transform: translateY(0); } to { transform: translateY(620px); } }
     @media (prefers-reduced-motion: reduce) {
-      .trace { animation: none; stroke-dasharray: none; stroke-opacity: .3; }
+      .flow, .flow2, .flow3, .trace { animation: none; stroke-dasharray: none; }
+      .pinPulse { animation: none; opacity: 1; }
+      .scan { animation: none; opacity: 0; }
     }
   </style>
 
-  <rect width="1000" height="420" fill="#F6F3EC"/>
+  <defs>
+    <pattern id="gridMinor" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#E7ECF5" stroke-width="1" opacity=".8"/>
+    </pattern>
+    <pattern id="gridMajor" width="120" height="120" patternUnits="userSpaceOnUse">
+      <path d="M120 0H0V120" fill="none" stroke="#DCE4F0" stroke-width="1" opacity=".8"/>
+    </pattern>
+    <linearGradient id="scanG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4F46E5" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#4F46E5" stop-opacity=".04"/>
+      <stop offset="1" stop-color="#4F46E5" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1000" height="460" fill="#F8FAFC"/>
+  <rect width="1000" height="460" fill="url(#gridMinor)"/>
+  <rect width="1000" height="460" fill="url(#gridMajor)"/>
 
   <!-- registration crosses -->
   <g class="dim" stroke-opacity=".5">
     <path d="M16 24H32M24 16V32"/>
     <path d="M968 24H984M976 16V32"/>
-    <path d="M16 392H32M24 384V400"/>
+    <path d="M16 436H32M24 428V444"/>
+    <path d="M968 436H984M976 428V444"/>
   </g>
 
   <!-- sheet header -->
@@ -81,39 +115,40 @@
     <text class="note" x="164" y="303">LLM</text>
 
     <text class="tiny" x="32" y="336" fill-opacity=".7">PROGRAMMING SINCE LATE 2019</text>
+    <text class="tiny" x="32" y="372" fill-opacity=".7">INTERPOSER FAN-OUT — 24 PINS</text>
   </g>
 
   <!-- package body -->
   <path class="outline" d="M374 96H602L618 112V340L602 356H374L358 340V112Z"/>
   <path class="inner" d="M382 104H594L610 120V332L594 348H382L366 332V120Z"/>
-  <circle class="led" cx="388" cy="122" r="3"/>
+  <circle class="led pinPulse" cx="388" cy="122" r="3"/>
 
   <!-- pins: 1-6 left, 7-12 bottom, 13-18 right, 19-24 top (counter-clockwise from pin 1) -->
   <g class="pin">
-    <rect x="338" y="136" width="20" height="10"/>
-    <rect x="338" y="170" width="20" height="10"/>
-    <rect x="338" y="204" width="20" height="10"/>
-    <rect x="338" y="238" width="20" height="10"/>
-    <rect x="338" y="272" width="20" height="10"/>
-    <rect x="338" y="306" width="20" height="10"/>
-    <rect x="398" y="356" width="10" height="20"/>
-    <rect x="432" y="356" width="10" height="20"/>
-    <rect x="466" y="356" width="10" height="20"/>
-    <rect x="500" y="356" width="10" height="20"/>
-    <rect x="534" y="356" width="10" height="20"/>
-    <rect x="568" y="356" width="10" height="20"/>
-    <rect x="618" y="306" width="20" height="10"/>
-    <rect x="618" y="272" width="20" height="10"/>
-    <rect x="618" y="238" width="20" height="10"/>
-    <rect x="618" y="204" width="20" height="10"/>
-    <rect x="618" y="170" width="20" height="10"/>
-    <rect x="618" y="136" width="20" height="10"/>
-    <rect x="568" y="76" width="10" height="20"/>
-    <rect x="534" y="76" width="10" height="20"/>
-    <rect x="500" y="76" width="10" height="20"/>
-    <rect x="466" y="76" width="10" height="20"/>
-    <rect x="432" y="76" width="10" height="20"/>
-    <rect x="398" y="76" width="10" height="20"/>
+    <rect x="338" y="136" width="20" height="10" rx="2"/>
+    <rect x="338" y="170" width="20" height="10" rx="2"/>
+    <rect x="338" y="204" width="20" height="10" rx="2"/>
+    <rect x="338" y="238" width="20" height="10" rx="2"/>
+    <rect x="338" y="272" width="20" height="10" rx="2"/>
+    <rect x="338" y="306" width="20" height="10" rx="2"/>
+    <rect x="398" y="356" width="10" height="20" rx="2"/>
+    <rect x="432" y="356" width="10" height="20" rx="2"/>
+    <rect x="466" y="356" width="10" height="20" rx="2"/>
+    <rect x="500" y="356" width="10" height="20" rx="2"/>
+    <rect x="534" y="356" width="10" height="20" rx="2"/>
+    <rect x="568" y="356" width="10" height="20" rx="2"/>
+    <rect x="618" y="306" width="20" height="10" rx="2"/>
+    <rect x="618" y="272" width="20" height="10" rx="2"/>
+    <rect x="618" y="238" width="20" height="10" rx="2"/>
+    <rect x="618" y="204" width="20" height="10" rx="2"/>
+    <rect x="618" y="170" width="20" height="10" rx="2"/>
+    <rect x="618" y="136" width="20" height="10" rx="2"/>
+    <rect x="568" y="76" width="10" height="20" rx="2"/>
+    <rect x="534" y="76" width="10" height="20" rx="2"/>
+    <rect x="500" y="76" width="10" height="20" rx="2"/>
+    <rect x="466" y="76" width="10" height="20" rx="2"/>
+    <rect x="432" y="76" width="10" height="20" rx="2"/>
+    <rect x="398" y="76" width="10" height="20" rx="2"/>
   </g>
 
   <!-- pin numbers -->
@@ -144,6 +179,54 @@
     <text x="403" y="70">24</text>
   </g>
 
+  <!-- interposer fan-out: left pins -->
+  <g>
+    <path class="fan" d="M338 141 C 327 141, 323 132, 313 132"/>
+    <path class="fan flow" pathLength="100" d="M338 175 C 326 175, 322 175, 312 175"/>
+    <path class="fan" d="M338 209 C 327 209, 323 205, 313 203"/>
+    <path class="fan" d="M338 243 C 327 243, 323 247, 313 249"/>
+    <path class="fan" d="M338 277 C 326 277, 322 281, 312 283"/>
+    <path class="fan" d="M338 311 C 327 311, 323 319, 313 321"/>
+    <circle class="via" cx="312" cy="132" r="1.8"/>
+    <circle class="via" cx="310" cy="175" r="1.8"/>
+    <circle class="via" cx="312" cy="203" r="1.8"/>
+    <circle class="via" cx="312" cy="249" r="1.8"/>
+    <circle class="via" cx="310" cy="283" r="1.8"/>
+    <circle class="via" cx="312" cy="321" r="1.8"/>
+  </g>
+
+  <!-- interposer fan-out: right pins -->
+  <g>
+    <path class="fan" d="M638 141 C 649 141, 653 132, 663 132"/>
+    <path class="fan" d="M638 175 C 650 175, 654 175, 664 175"/>
+    <path class="fan flow flow2" pathLength="100" d="M638 209 C 649 209, 653 205, 663 203"/>
+    <path class="fan" d="M638 243 C 650 243, 654 247, 664 249"/>
+    <path class="fan" d="M638 277 C 649 277, 653 281, 663 283"/>
+    <path class="fan" d="M638 311 C 650 311, 654 319, 664 321"/>
+    <circle class="via" cx="664" cy="132" r="1.8"/>
+    <circle class="via" cx="666" cy="175" r="1.8"/>
+    <circle class="via" cx="664" cy="203" r="1.8"/>
+    <circle class="via" cx="666" cy="249" r="1.8"/>
+    <circle class="via" cx="664" cy="283" r="1.8"/>
+    <circle class="via" cx="666" cy="321" r="1.8"/>
+  </g>
+
+  <!-- interposer fan-out: top pins -->
+  <g>
+    <path class="fan" d="M403 76V66"/>
+    <path class="fan" d="M437 76V66"/>
+    <path class="fan" d="M471 76V66"/>
+    <path class="fan flow flow3" pathLength="100" d="M505 76V66"/>
+    <path class="fan" d="M539 76V66"/>
+    <path class="fan" d="M573 76V66"/>
+    <circle class="via" cx="403" cy="63" r="1.6"/>
+    <circle class="via" cx="437" cy="63" r="1.6"/>
+    <circle class="via" cx="471" cy="63" r="1.6"/>
+    <circle class="via" cx="505" cy="63" r="1.6"/>
+    <circle class="via" cx="539" cy="63" r="1.6"/>
+    <circle class="via" cx="573" cy="63" r="1.6"/>
+  </g>
+
   <!-- die marking -->
   <g class="mono" text-anchor="middle">
     <text class="mark" x="488" y="212">JEY CODE</text>
@@ -152,15 +235,15 @@
     <text class="tag" x="488" y="288">Measured, not claimed.</text>
   </g>
 
-  <!-- travelling trace -->
+  <!-- travelling trace around the die -->
   <path class="trace" pathLength="100" d="M382 104H594L610 120V332L594 348H382L366 332V120Z"/>
 
   <!-- vertical dimension -->
   <g class="dim">
-    <path d="M664 96V356"/>
-    <path d="M658 96H670M658 356H670"/>
+    <path d="M672 96V356"/>
+    <path d="M666 96H678M666 356H678"/>
   </g>
-  <g class="mono"><text class="tiny" x="682" y="230" transform="rotate(-90 682 230)" text-anchor="middle">260 NOM</text></g>
+  <g class="mono"><text class="tiny" x="688" y="226" transform="rotate(-90 688 226)" text-anchor="middle">260 NOM</text></g>
 
   <!-- right ratings block -->
   <g class="mono">
@@ -195,4 +278,7 @@
     <text class="cell" x="908" y="368">SHEET</text>
     <text class="cells" x="908" y="386">1 OF 1</text>
   </g>
+
+  <!-- scanline shimmer -->
+  <rect class="scan" x="0" y="-140" width="1000" height="140" fill="url(#scanG)"/>
 </svg>

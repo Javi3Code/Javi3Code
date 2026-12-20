@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" alt="JEY CODE datasheet cover: QFP-24 package outline, part JC-2026-12, die marked Java-born. Rust-bound. Measured, not claimed." width="100%">
+  <img src="assets/hero-light.svg" alt="JEY CODE datasheet cover: QFP-24 package with interposer fan-out traces, glowing die marked JEY CODE, part JC-2026-12 — Java-born. Rust-bound. Measured, not claimed." width="100%">
 </picture>
 
 ## 1 · Features
@@ -37,17 +37,17 @@ One developer, four eras. Started on the JVM, taught it in Spanish, moved to the
 | `N` | Years shipping code | 7 (since late 2019) |
 | `R[PUB]` | Public repositories | 28 |
 | `★` | Stars | 17 |
-| `λ` | Primary languages | 7 |
+| `λ` | Primary languages | 8 |
 | `YT` | Channel live since | 2020 |
 | `V[DD]` | Supply | 1 × curiosity |
 
-**Test conditions.** GitHub API, 2026-12-19. Forks excluded. Section 6 is live; this table is a snapshot.
+**Test conditions.** GitHub API, 2026-12-20. Forks excluded. Section 6 is live; this table is a snapshot.
 
 ## 5 · Functional Block Diagram
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/blocks-dark.svg">
-  <img src="assets/blocks-light.svg" alt="Functional block diagram: U1 JVM 2019, U2 teaching 2021, U3 IDE tooling 2024, U4 inference infrastructure 2026." width="100%">
+  <img src="assets/blocks-light.svg" alt="Functional block diagram: four era modules on a signal path — U1 JVM 2019, U2 teaching 2021, U3 IDE tooling 2024, U4 inference infrastructure 2026." width="100%">
 </picture>
 
 U1–U4 are eras, not employers. Each one supplied the next.
