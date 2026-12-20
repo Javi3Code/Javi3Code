@@ -22,7 +22,7 @@ One developer, four eras. Started on the JVM, taught it in Spanish, moved to the
 
 | Symbol | Parameter | Rating |
 | --- | --- | --- |
-| `TSC` | Time since last commit | moments |
+| `TSC` | Time since last commit | 12 hours |
 | `UNVERIFIED` | Claim without public evidence | 0 |
 | `VENDOR-WIDGET` | Third-party image service in a README | 0 |
 | `UNTESTED` | Behavior merged with no failing test first | 0 |
