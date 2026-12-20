@@ -25,21 +25,27 @@ API = "https://api.github.com"
 
 PALETTE = {
     "dark": {
-        "bg": "#0B0E11",
+        "bg": "#070B14",
         "ink": "#E6EDF3",
-        "dim": "#8B98A5",
-        "hair": "#21262D",
-        "trace": "#39D353",
-        "signal": "#58A6FF",
+        "dim": "#7C8AA0",
+        "hair": "#1C2A44",
+        "trace": "#22D3EE",
+        "signal": "#8B5CF6",
     },
     "light": {
-        "bg": "#F6F3EC",
-        "ink": "#14181C",
-        "dim": "#5A6672",
-        "hair": "#D8D3C6",
-        "trace": "#0B7A3B",
-        "signal": "#0550AE",
+        "bg": "#F8FAFC",
+        "ink": "#0F172A",
+        "dim": "#5B6B84",
+        "hair": "#E2E8F0",
+        "trace": "#4F46E5",
+        "signal": "#7C3AED",
     },
+}
+
+# blueprint grid, same values as assets/hero-*.svg and assets/blocks-*.svg
+GRID = {
+    "dark": {"minor": "#14203A", "major": "#1B2C4E"},
+    "light": {"minor": "#E7ECF5", "major": "#DCE4F0"},
 }
 
 W, H = 1000, 380
@@ -82,6 +88,7 @@ def esc(text: str) -> str:
 
 def curve_svg(data: dict, mode: str) -> str:
     c = PALETTE[mode]
+    g = GRID[mode]
     years = list(data["per_year"].keys())
     counts = [data["per_year"][y] for y in years]
 
@@ -136,13 +143,33 @@ def curve_svg(data: dict, mode: str) -> str:
     .v    {{ font-size: 9px; letter-spacing: .4px; fill: {c['ink']}; }}
     .hair {{ stroke: {c['hair']}; stroke-width: 1; fill: none; }}
     .axis {{ stroke: {c['dim']}; stroke-opacity: .6; stroke-width: 1; fill: none; }}
+    .dim  {{ stroke: {c['dim']}; stroke-opacity: .6; stroke-width: 1; fill: none; }}
     .curve {{ fill: none; stroke: {c['trace']}; stroke-width: 1.6; stroke-linejoin: round; }}
     .draw {{ stroke-dasharray: 100; stroke-dashoffset: 100; animation: draw 2.4s ease-out forwards; }}
     @keyframes draw {{ to {{ stroke-dashoffset: 0; }} }}
     @media (prefers-reduced-motion: reduce) {{ .draw {{ animation: none; stroke-dashoffset: 0; }} }}
   </style>
 
+  <defs>
+    <pattern id="gridMinor" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="{g['minor']}" stroke-width="1" opacity="{'0.5' if mode == 'dark' else '0.8'}"/>
+    </pattern>
+    <pattern id="gridMajor" width="120" height="120" patternUnits="userSpaceOnUse">
+      <path d="M120 0H0V120" fill="none" stroke="{g['major']}" stroke-width="1" opacity="{'0.55' if mode == 'dark' else '0.8'}"/>
+    </pattern>
+  </defs>
+
   <rect width="{W}" height="{H}" fill="{c['bg']}"/>
+  <rect width="{W}" height="{H}" fill="url(#gridMinor)"/>
+  <rect width="{W}" height="{H}" fill="url(#gridMajor)"/>
+
+  <!-- registration crosses -->
+  <g class="dim" stroke-opacity=".5">
+    <path d="M16 24H32M24 16V32"/>
+    <path d="M968 24H984M976 16V32"/>
+    <path d="M16 356H32M24 348V364"/>
+    <path d="M968 356H984M976 348V364"/>
+  </g>
 
   <g class="mono">
     <text class="lbl" x="32" y="40">FIG. 3 — TYPICAL PERFORMANCE CHARACTERISTICS</text>
