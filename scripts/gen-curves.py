@@ -143,7 +143,7 @@ def curve_svg(data: dict, mode: str) -> str:
     .v    {{ font-size: 9px; letter-spacing: .4px; fill: {c['ink']}; }}
     .hair {{ stroke: {c['hair']}; stroke-width: 1; fill: none; }}
     .axis {{ stroke: {c['dim']}; stroke-opacity: .6; stroke-width: 1; fill: none; }}
-    .dim  {{ stroke: {c['dim']}; stroke-opacity: .6; stroke-width: 1; fill: none; }}
+    .reg  {{ stroke: {c['dim']}; stroke-opacity: .5; stroke-width: 1; fill: none; }}
     .curve {{ fill: none; stroke: {c['trace']}; stroke-width: 1.6; stroke-linejoin: round; }}
     .draw {{ stroke-dasharray: 100; stroke-dashoffset: 100; animation: draw 2.4s ease-out forwards; }}
     @keyframes draw {{ to {{ stroke-dashoffset: 0; }} }}
@@ -164,7 +164,7 @@ def curve_svg(data: dict, mode: str) -> str:
   <rect width="{W}" height="{H}" fill="url(#gridMajor)"/>
 
   <!-- registration crosses -->
-  <g class="dim" stroke-opacity=".5">
+  <g class="reg">
     <path d="M16 24H32M24 16V32"/>
     <path d="M968 24H984M976 16V32"/>
     <path d="M16 356H32M24 348V364"/>
