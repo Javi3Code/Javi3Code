@@ -268,7 +268,7 @@
     <text class="lbl" x="700" y="86">ABSOLUTE MAXIMUM</text>
     <path class="hair" d="M700 106H968"/>
     <text class="lbl" x="700" y="124">TSC</text>
-    <text class="val" x="968" y="124" text-anchor="end">5 MIN</text>
+    <text class="val" x="968" y="124" text-anchor="end">NOW</text>
     <path class="hair" d="M700 132H968"/>
     <text class="lbl" x="700" y="150">UNVERIFIED</text>
     <text class="val" x="968" y="150" text-anchor="end">NOT RATED</text>
