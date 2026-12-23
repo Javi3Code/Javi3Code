@@ -59,7 +59,7 @@ U1–U4 are eras, not employers. Each one supplied the next.
   <img src="assets/curves-light.svg" alt="Generated panels: repositories created per year, cumulative total 31." width="100%">
 </picture>
 
-Generated from the API on a schedule and on every push; commits only when the numbers move. Empty years stay as zero bars.
+Generated from the API on a schedule and on every push; commits only when the numbers move. Empty years render as zero bars.
 
 ## 7 · Pin Configuration and Function
 
@@ -67,7 +67,7 @@ Generated from the API on a schedule and on every push; commits only when the nu
 | --- | --- | --- |
 | 1–6 | `JVM` · `JAVA` | The home platform. 18 repositories. |
 | 7–9 | `XML` · `JDBC` · `SWING` | Standard library: DOM, SAX, JAXB, reflection, UI effects. |
-| 10–11 | `KOTLIN` · `IDE` | Cathedral, an IntelliJ theme. |
+| 10–11 | `KOTLIN` · `IDE` | Cathedral, an IntelliJ IDEA theme. |
 | 12–14 | `RUST` · `TTL` | Inference gateway: rate-limiter core, omlx proxy, nan relay. |
 | 15–17 | `PYTHON` · `EMBEDDINGS` | Semantic retrieval, ranked with measured evidence. |
 | 18–20 | `GO` · `PACT` | Machine-checkable contract layer: the repo requests, the machine grants. |
@@ -83,7 +83,7 @@ Generated from the API on a schedule and on every push; commits only when the nu
 | [`jai_istari`](https://github.com/Javi3Code/jai_istari) | Python | Zero-trust defensive-security agent system. Python stdlib only. |
 | [`jai-inference`](https://github.com/Javi3Code/jai-inference) | Rust, Go, Shell | Inference gateway: rate-limiter core, omlx proxy, nan relay. |
 | [`rhizoma`](https://github.com/Javi3Code/rhizoma) | Python | Semantic retrieval with measured evidence. |
-| [`JAVA_EXTERNAL_LIBRARIES`](https://github.com/Javi3Code/JAVA_EXTERNAL_LIBRARIES) | Java | Libraries outside the JDK. Most-starred part. |
+| [`JAVA_EXTERNAL_LIBRARIES`](https://github.com/Javi3Code/JAVA_EXTERNAL_LIBRARIES) | Java | Libraries outside the JDK. The most-starred repo here. |
 | [`JAVA_MULTI_THREAD`](https://github.com/Javi3Code/JAVA_MULTI_THREAD) | Java | Multi-threaded Java, for the channel. |
 | [`Cathedral_Theme`](https://github.com/Javi3Code/Cathedral_Theme) | Kotlin | Cathedral, an IntelliJ IDEA theme. |
 | [`YTCourse_Java-Functional-Programming`](https://github.com/Javi3Code/YTCourse_Java-Functional-Programming) | Java | The course, published as code. |
