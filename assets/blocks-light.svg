@@ -1,26 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300" role="img" aria-labelledby="blkTitle blkDesc">
   <title id="blkTitle">JEY CODE — functional block diagram</title>
-  <desc id="blkDesc">Four sequential era modules U1 to U4 on a signal path over a paper-white blueprint grid: 2019 JVM and bytecode, 2021 teaching, 2024 tooling, 2026 inference infrastructure, supplied by one rail and tied to ground, with a gentle dash-flow suggesting signal moving through the eras.</desc>
+  <desc id="blkDesc">Four sequential era modules U1 to U4 on a signal path over a deep-navy blueprint grid: 2019 JVM and bytecode, 2021 teaching, 2024 tooling, 2026 inference infrastructure, supplied by one rail and tied to ground, with a gentle dash-flow suggesting signal moving through the eras.</desc>
   <style>
     .mono  { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
-    .lbl   { font-size: 9px; letter-spacing: 1.7px; fill: #5B6B84; }
-    .tiny  { font-size: 7px; letter-spacing: 1.1px; fill: #5B6B84; }
-    .unit  { font-size: 8px; letter-spacing: 1.4px; fill: #5B6B84; }
-    .head  { font-size: 10px; letter-spacing: 1.2px; fill: #0F172A; }
-    .body  { font-size: 7.5px; letter-spacing: .3px; fill: #5B6B84; }
-    .sig   { font-size: 7px; letter-spacing: .8px; fill: #4F46E5; }
-    .hair  { stroke: #E2E8F0; stroke-width: 1; fill: none; }
-    .box   { fill: #FFFFFF; fill-opacity: .85; stroke: #94A3B8; stroke-width: 1.2; }
-    .rail  { stroke: #4F46E5; stroke-opacity: .6; stroke-width: 1.2; fill: none; }
-    .gnd   { stroke: #5B6B84; stroke-opacity: .7; stroke-width: 1; fill: none; }
-    .dim   { stroke: #5B6B84; stroke-opacity: .55; stroke-width: 1; fill: none; }
-    .node  { fill: #4F46E5; }
-    .arrow { fill: #5B6B84; }
-    .edgeC { stroke: #4F46E5; stroke-width: 2; fill: none; }
-    .edgeV { stroke: #7C3AED; stroke-width: 2; fill: none; }
-    .link  { fill: none; stroke: #4F46E5; stroke-opacity: .35; stroke-width: 1.2; }
+    .lbl   { font-size: 9px; letter-spacing: 1.7px; fill: #7C8AA0; }
+    .tiny  { font-size: 7px; letter-spacing: 1.1px; fill: #7C8AA0; }
+    .unit  { font-size: 8px; letter-spacing: 1.4px; fill: #7C8AA0; }
+    .head  { font-size: 10px; letter-spacing: 1.2px; fill: #14181C; }
+    .body  { font-size: 7.5px; letter-spacing: .3px; fill: #7C8AA0; }
+    .sig   { font-size: 7px; letter-spacing: .8px; fill: #22D3EE; }
+    .hair  { stroke: #1C2A44; stroke-width: 1; fill: none; }
+    .box   { fill: #0D1526; fill-opacity: .72; stroke: #33415C; stroke-width: 1.2; }
+    .rail  { stroke: #22D3EE; stroke-opacity: .7; stroke-width: 1.2; fill: none; }
+    .gnd   { stroke: #7C8AA0; stroke-opacity: .7; stroke-width: 1; fill: none; }
+    .dim   { stroke: #7C8AA0; stroke-opacity: .55; stroke-width: 1; fill: none; }
+    .node  { fill: #22D3EE; }
+    .arrow { fill: #7C8AA0; }
+    .edgeC { stroke: #22D3EE; stroke-width: 2; fill: none; }
+    .edgeV { stroke: #8B5CF6; stroke-width: 2; fill: none; }
+    .link  { fill: none; stroke: #22D3EE; stroke-opacity: .35; stroke-width: 1.2; }
     .pulse {
-      fill: none; stroke: #4F46E5; stroke-width: 1.6; stroke-linecap: round;
+      fill: none; stroke: #22D3EE; stroke-width: 1.6; stroke-linecap: round;
       stroke-dasharray: 14 86;
       animation: flow 6s linear infinite;
     }
@@ -28,13 +28,13 @@
     .pulse3 { animation-delay: 4s; animation-fill-mode: backwards; }
     @keyframes flow { from { stroke-dashoffset: 100; } to { stroke-dashoffset: 0; } }
     .railPulse {
-      fill: none; stroke: #4F46E5; stroke-width: 1.6; stroke-linecap: round;
+      fill: none; stroke: #22D3EE; stroke-width: 1.6; stroke-linecap: round;
       stroke-dasharray: 8 92;
       animation: flow 11s linear infinite;
     }
-    .led  { fill: #4F46E5; animation: blink 4s ease-in-out infinite; }
+    .led  { fill: #22D3EE; animation: blink 4s ease-in-out infinite; }
     .led2 { animation-delay: 1s; animation-fill-mode: backwards; }
-    .ledV { fill: #7C3AED; animation: blink 4s ease-in-out 2s infinite; }
+    .ledV { fill: #8B5CF6; animation: blink 4s ease-in-out 2s infinite; }
     .ledV2 { animation-delay: 3s; animation-fill-mode: backwards; }
     @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: .35; } }
     @media (prefers-reduced-motion: reduce) {
@@ -45,14 +45,14 @@
 
   <defs>
     <pattern id="gridMinor" width="24" height="24" patternUnits="userSpaceOnUse">
-      <path d="M24 0H0V24" fill="none" stroke="#E7ECF5" stroke-width="1" opacity=".8"/>
+      <path d="M24 0H0V24" fill="none" stroke="#E7ECF5" stroke-width="1" opacity=".5"/>
     </pattern>
     <pattern id="gridMajor" width="120" height="120" patternUnits="userSpaceOnUse">
-      <path d="M120 0H0V120" fill="none" stroke="#DCE4F0" stroke-width="1" opacity=".8"/>
+      <path d="M120 0H0V120" fill="none" stroke="#DCE4F0" stroke-width="1" opacity=".55"/>
     </pattern>
   </defs>
 
-  <rect width="1000" height="300" fill="#F8FAFC"/>
+  <rect width="1000" height="300" fill="#070B14"/>
   <rect width="1000" height="300" fill="url(#gridMinor)"/>
   <rect width="1000" height="300" fill="url(#gridMajor)"/>
 

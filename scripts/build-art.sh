@@ -18,6 +18,8 @@ PALETTE = {
     "#39D353": "#0B7A3B",  # trace green -> ink green
     "#58A6FF": "#0550AE",  # signal blue
     "#21262D": "#D8D3C6",  # hairline
+    "#14203A": "#E7ECF5",  # grid minor stroke -> light grid minor (matches gen-curves.py GRID)
+    "#1B2C4E": "#DCE4F0",  # grid major stroke -> light grid major (matches gen-curves.py GRID)
 }
 PATTERN = re.compile("|".join(map(re.escape, PALETTE)))
 

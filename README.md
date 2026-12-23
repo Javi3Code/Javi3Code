@@ -5,7 +5,7 @@
 
 ## 1 · Features
 
-- **Backend first.** Java since 2019. 18 of 28 public repos.
+- **Backend first.** Java since 2019. 18 of 31 public repos.
 - **Composition over inheritance.** The default, in code and in structure.
 - **Java lover.** 18 repos, a YouTube channel, and the JDK still wins.
 - **Self-taught, methodical.** No bootcamp. Four eras of the same build.
@@ -22,7 +22,7 @@ One developer, four eras. Started on the JVM, taught it in Spanish, moved to the
 
 | Symbol | Parameter | Rating |
 | --- | --- | --- |
-| `TSC` | Time since last commit | 12 hours |
+| `TSC` | Time since last commit | 5 minutes |
 | `UNVERIFIED` | Claim without public evidence | 0 |
 | `VENDOR-WIDGET` | Third-party image service in a README | 0 |
 | `UNTESTED` | Behavior merged with no failing test first | 0 |
@@ -35,13 +35,13 @@ One developer, four eras. Started on the JVM, taught it in Spanish, moved to the
 | Symbol | Parameter | Value |
 | --- | --- | --- |
 | `N` | Years shipping code | 7 (since late 2019) |
-| `R[PUB]` | Public repositories | 28 |
-| `★` | Stars | 17 |
-| `λ` | Primary languages | 8 |
+| `R[PUB]` | Public repositories | 31 |
+| `★` | Stars | 18 |
+| `λ` | Primary languages | 9 |
 | `YT` | Channel live since | 2020 |
 | `V[DD]` | Supply | 1 × curiosity |
 
-**Test conditions.** GitHub API, 2026-12-20. Forks excluded. Section 6 is live; this table is a snapshot.
+**Test conditions.** GitHub API, 2026-12-23. Forks excluded. Section 6 is live; this table is a snapshot.
 
 ## 5 · Functional Block Diagram
 
@@ -56,7 +56,7 @@ U1–U4 are eras, not employers. Each one supplied the next.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/curves-dark.svg">
-  <img src="assets/curves-light.svg" alt="Generated panels: repositories created per year, cumulative total 28." width="100%">
+  <img src="assets/curves-light.svg" alt="Generated panels: repositories created per year, cumulative total 31." width="100%">
 </picture>
 
 Generated from the API on a schedule and on every push; commits only when the numbers move. Empty years stay as zero bars.
